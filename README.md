@@ -17,7 +17,7 @@ Projenin genel arayüz akışı ve kullanıcı deneyimi demo videosunda gösteri
 
 # 🖥️ Fullscreen View
 
-![Fullscreen](screen/fullscreen.png)
+![Fullscreen](screen/fullscreen.github.png)
 
 Uygulamanın tam ekran görünümü ve genel arayüz yapısı.
 
